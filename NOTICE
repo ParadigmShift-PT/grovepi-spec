@@ -1,0 +1,38 @@
+grovepi-spec
+============
+
+This artifact is a vendored copy of third-party MIT-licensed code, repackaged
+under ParadigmShift Maven coordinates so it can be consumed from the
+ParadigmShift Maven repository (https://maven.paradigmshift.pt) without
+depending on third-party hosts that may become unavailable.
+
+LICENSE
+
+The MIT License of the original work applies in full and is reproduced
+verbatim in the LICENSE file. ParadigmShift makes no additional licensing
+claim over this code.
+
+PROVENANCE
+
+  Original GrovePi project
+    Copyright (C) 2019 Dexter Industries
+    https://github.com/DexterInd/GrovePi
+    A platform for connecting Grove sensors to the Raspberry Pi.
+
+  Java port (upstream of this fork)
+    Maintained by yafna
+    https://github.com/yafna
+    Repackaged the Dexter Industries work as Maven artifacts targeting Java
+    and the Pi4J library, originally published under the Maven coordinates
+    com.github.yafna.raspberry:grovepi-spec.
+
+  Repackaged for the ParadigmShift ecosystem
+    pt.paradigmshift.iot:grovepi-spec
+    https://www.paradigmshift.pt
+    Maven coordinates and build / release plumbing changed; package paths
+    (com.github.yafna.raspberry.grovepi.*) and source code are unchanged
+    so existing consumers can switch by editing their pom.xml only.
+
+The MIT licence requires the original copyright notice and permission notice
+to be preserved in all copies or substantial portions of the Software. Both
+are present in the LICENSE file.
