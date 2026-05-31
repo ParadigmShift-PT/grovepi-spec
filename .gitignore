@@ -20,3 +20,6 @@ buildNumber.properties
 /ProjectStub/build/
 /ProjectStub/dist/
 /bin/
+
+# Claude Code per-project guidance (local, not committed)
+CLAUDE.md
